@@ -1,8 +1,8 @@
 {
   "packId": "wb_welfare_pack_v2",
   "state": "WB",
-  "version": "2.0.4",
-  "updatedAt": "2026-11-30",
+  "version": "2.0.5",
+  "updatedAt": "2026-12-01",
   "schemes": [
     {
       "id": "wb_lakshmir_bhandar",
@@ -3460,7 +3460,7 @@
       "id": "wb_live_accidental_benefit",
       "level": "state",
       "state": "WB",
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Accidental Benefit",
@@ -3509,7 +3509,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Accidental%20Benefit",
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-12-01",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
@@ -4846,7 +4846,7 @@
       "id": "wb_live_miscarriage_benefit",
       "level": "state",
       "state": "WB",
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Miscarriage Benefit",
@@ -4895,7 +4895,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Miscarriage%20Benefit",
-      "last_verified": "2026-11-29",
+      "last_verified": "2026-12-01",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
@@ -5693,7 +5693,7 @@
       "id": "wb_live_integrated_scheme_for_export_promotion_quali",
       "level": "state",
       "state": "WB",
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Export ",
@@ -5742,7 +5742,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Integrated%20Scheme%20for%20Export%20Promotion%20%26%20Quality%20Improvement%20in%20Spices%20and%20Research%20and%20Development%20of%20Cardamom%3A%20Export%20Oriented%20Production%3A%20Large%20Cardamom%20Certified%20Nursery%20(Unit)",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-01",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
@@ -6054,6 +6054,83 @@
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Improved%20Cultivation%20and%20Advanced%20Retting%20Exercise%20(I-CARE)",
       "last_verified": "2026-11-30",
+      "verified_by": "myscheme_live_sync",
+      "owner": "myscheme.gov.in (West Bengal)",
+      "target_groups": [
+        "bpl_low_income"
+      ],
+      "steps": {
+        "en": [
+          "Keep your Aadhaar card, bank passbook, and supporting eligibility documents ready",
+          "Open the official myScheme.gov.in listing to review latest guidelines and open the application portal",
+          "Submit the application online or at your nearest CSC / BDO office and save the acknowledgement receipt"
+        ],
+        "bn": [
+          "আপনার আধার কার্ড, ব্যাঙ্ক পাসবই এবং প্রয়োজনীয় নথি প্রস্তুত রাখুন",
+          "সর্বশেষ নিয়মাবলী জানতে অফিসিয়াল myScheme.gov.in পেজ খুলুন",
+          "অনলাইনে বা নিকটতম সিএসসি / বিডিও অফিসে আবেদন জমা দিয়ে রসিদ সংরক্ষণ করুন"
+        ],
+        "as": [
+          "আপোনাৰ আধাৰ কাৰ্ড, বেংক পাছবুক আৰু প্ৰয়োজনীয় নথিপত্ৰ সাজু ৰাখক",
+          "শেহতীয়া নিয়ম-নীতিৰ বাবে অফিচিয়েল myScheme.gov.in পৃষ্ঠা খোলক",
+          "অনলাইন বা ওচৰৰ চিএছচি / বিডিঅ’ কাৰ্যালয়ত আবেদন দাখিল কৰি ৰচিদ ৰাখক"
+        ]
+      }
+    },
+    {
+      "id": "wb_live_large_cardamom_irrigation_land_development_i",
+      "level": "state",
+      "state": "WB",
+      "status": "active",
+      "version": "1.0.0",
+      "name": {
+        "en": "Large cardamom Irrigation Land Development : Irrigation equipment (nos)",
+        "bn": "Large cardamom Irrigation Land Development : Irrigation equipment (nos)",
+        "as": "Large cardamom Irrigation Land Development : Irrigation equipment (nos)",
+        "hi": "Large cardamom Irrigation Land Development : Irrigation equipment (nos)",
+        "ne": "Large cardamom Irrigation Land Development : Irrigation equipment (nos)"
+      },
+      "benefit": {
+        "en": "Official West Bengal welfare scheme listed on myScheme.gov.in. Check full benefit amount, eligibility criteria, and online application steps on the official portal.",
+        "bn": "পশ্চিমবঙ্গ সরকার-এর সরকারি প্রকল্প (myScheme.gov.in থেকে স্বয়ংক্রিয়ভাবে আপডেট করা হয়েছে)। বিস্তারিত সুবিধা ও আবেদনের জন্য অফিসিয়াল পোর্টাল দেখুন।",
+        "as": "পশ্চিমবংগ চৰকাৰৰ চৰকাৰী আঁচনি (myScheme.gov.in ৰ পৰা স্বয়ংক্ৰিয়ভাৱে আপডেট কৰা হৈছে)। সবিশেষ সুবিধা আৰু আবেদনৰ বাবে অফিচিয়েল পৰ্টেল চাওক।",
+        "hi": "West Bengal की आधिकारिक योजना (myScheme.gov.in से ऑटो-अपडेटेड)। पूरी पात्रता और लाभ के लिए आधिकारिक पोर्टल देखें।",
+        "ne": "West Bengal को आधिकारिक योजना (myScheme.gov.in बाट स्वतः अपडेट गरिएको)। पूर्ण लाभ र आवेदन विवरणको लागि आधिकारिक पोर्टल हेर्नुहोस्।"
+      },
+      "eligibility": {
+        "all": [
+          {
+            "field": "state",
+            "op": "==",
+            "value": "WB"
+          },
+          {
+            "field": "has_bank_account",
+            "op": "==",
+            "value": true
+          }
+        ]
+      },
+      "documents": [
+        {
+          "id": "aadhaar"
+        },
+        {
+          "id": "bank_passbook"
+        }
+      ],
+      "where": {
+        "office_type": [
+          "duare_sarkar",
+          "bdo",
+          "csc"
+        ],
+        "portal_url": "https://www.myscheme.gov.in/search?keyword=Large%20cardamom%20Irrigation%20Land%20Development%20%3A%20Irrigation%20equipment%20(nos)"
+      },
+      "cost": "free",
+      "deadline": null,
+      "source_url": "https://www.myscheme.gov.in/search?keyword=Large%20cardamom%20Irrigation%20Land%20Development%20%3A%20Irrigation%20equipment%20(nos)",
+      "last_verified": "2026-12-01",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
