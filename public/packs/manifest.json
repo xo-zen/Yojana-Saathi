@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:56:50.471Z",
+  "updatedAt": "2026-12-11T17:03:15.953Z",
   "sourcesChecked": [
     "myscheme.gov.in (Assam)",
     "myscheme.gov.in (West Bengal)",
@@ -7,50 +7,52 @@
     "official_portal_liveness"
   ],
   "added": [
-    "central_live_travel_grant_to_academicians_scientists_to_g",
-    "central_live_dr_babasaheb_ambedkar_udyog_uday_yojana_assi",
-    "as_live_maternity_benefit_a_b_o_c_w_w_b",
-    "as_live_swachh_bharat_mission_urban_2_0"
+    "central_live_pm_street_vendor_s_atmanirbhar_nidhi_pm_svan",
+    "wb_live_maternity_benefit",
+    "wb_live_free_travel_for_people_with_dementia",
+    "as_live_death_benefit_a_b_o_c_w_w_b"
   ],
   "closed": [
-    "central_live_grant_to_meritorious_wards_of_esm_in_sports_",
-    "central_live_national_mission_for_sustainable_agriculture",
-    "wb_live_west_bengal_bhabishyat_credit_card_scheme_wb",
-    "as_live_inter_state_border_areas_development_program",
-    "as_live_national_startup_awards",
-    "as_live_karmashree_the_chief_minister_s_award_for_ex"
+    "central_live_national_scholarship_for_post_graduate_studi",
+    "central_live_pradhan_mantri_matsya_sampada_yojana",
+    "central_live_pradhan_mantri_bhartiya_janaushadhi_pariyoja",
+    "central_live_travel_grant_to_academicians_scientists_to_g",
+    "central_live_dr_babasaheb_ambedkar_udyog_uday_yojana_assi",
+    "wb_live_cost_of_spectacle_for_the_construction_worke",
+    "wb_live_improved_cultivation_and_advanced_retting_ex",
+    "wb_live_financial_assistance_for_education_of_self_c",
+    "as_live_journalist_s_medical_welfare_scheme_assam",
+    "as_live_improved_cultivation_and_advanced_retting_ex",
+    "wb_sikshashree"
   ],
   "reactivated": [
-    "central_live_national_csr_awards",
-    "central_live_pradhan_mantri_matsya_sampada_yojana",
-    "central_live_national_awards_to_teachers",
-    "central_live_national_water_awards",
-    "wb_live_farm_machinery_bank_fmb_farm_machinery_hub_f",
-    "wb_live_chief_minister_floriculture_mission",
-    "as_live_special_incentive_to_obc_meritorious_student",
-    "as_live_chief_minister_floriculture_mission",
-    "as_live_pre_matric_post_matric_scholarship",
-    "as_live_ishan_uday_special_scholarship_scheme_for_no",
-    "as_live_scheme_of_scholarship_for_sainik_schools",
-    "as_live_scheme_for_financial_assistance_for_veteran_"
+    "central_live_national_startup_awards",
+    "central_live_national_gopal_ratna_award",
+    "wb_live_accidental_benefit",
+    "wb_live_incentive_scheme_for_msmes_in_powerloom_sect",
+    "wb_live_west_bengal_bhabishyat_credit_card_scheme_wb",
+    "wb_live_medical_expenses_treatment_for_major_ailment",
+    "wb_live_tool_purchase_grant_for_the_construction_wor",
+    "as_live_inter_state_border_areas_development_program",
+    "as_live_national_startup_awards"
   ],
   "packs": {
     "CENTRAL": {
-      "version": "2.0.13",
-      "total": 118,
-      "active": 59,
-      "closed": 59
+      "version": "2.0.14",
+      "total": 119,
+      "active": 57,
+      "closed": 62
     },
     "WB": {
-      "version": "2.0.13",
-      "total": 67,
-      "active": 28,
-      "closed": 39
+      "version": "2.0.14",
+      "total": 69,
+      "active": 31,
+      "closed": 38
     },
     "AS": {
-      "version": "2.0.12",
-      "total": 91,
-      "active": 43,
+      "version": "2.0.13",
+      "total": 92,
+      "active": 44,
       "closed": 48
     }
   }
