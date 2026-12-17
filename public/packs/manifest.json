@@ -1,50 +1,36 @@
 {
-  "updatedAt": "2026-12-16T12:50:47.386Z",
+  "updatedAt": "2026-12-17T07:43:49.110Z",
   "sourcesChecked": [
-    "myscheme.gov.in (West Bengal)",
     "myscheme.gov.in (Assam)",
+    "myscheme.gov.in (West Bengal)",
     "myscheme.gov.in (Central)",
     "official_portal_liveness"
   ],
   "added": [
-    "wb_live_dr_ambedkar_medical_aid_scheme_revised_2009",
-    "as_live_dr_ambedkar_medical_aid_scheme_revised_2009",
-    "as_live_mukhiya_mantri_protsahan_yojna"
+    "central_live_honor_encouragement_of_national_internationa"
   ],
   "closed": [
-    "central_live_national_scholarship_for_post_graduate_studi",
-    "central_live_national_handloom_development_programme_nhdp",
-    "central_live_national_awards_to_teachers",
-    "central_live_dr_ambedkar_central_sector_scheme_of_interes",
-    "central_live_mukhyamantri_ayushman_aarogya_yojana",
-    "wb_live_chief_minister_floriculture_mission",
-    "as_live_interest_subvention_scheme_for_housing_loan_",
-    "as_live_chief_minister_floriculture_mission",
-    "as_live_journalist_s_medical_welfare_scheme_assam"
+    "central_live_national_youth_award",
+    "central_live_pm_surya_ghar_muft_bijli_yojana",
+    "central_live_pradhan_mantri_matsya_sampada_yojana",
+    "central_live_national_savings_certificates_viii_issue_sch",
+    "as_live_inter_state_border_areas_development_program",
+    "as_live_mukhya_mantrir_eti_koli_duti_paat"
   ],
   "reactivated": [
-    "central_live_pradhan_mantri_shram_yogi_maan_dhan",
-    "central_live_pm_surya_ghar_muft_bijli_yojana",
-    "central_live_atal_mission_for_rejuvenation_and_urban_tran",
-    "central_live_production_linked_incentive_pli_scheme_for_n",
-    "wb_live_the_west_bengal_incentive_scheme_state_capit",
-    "wb_live_credit_linked_subsidy_scheme_for_rural_entre",
-    "wb_live_matsya_jeebi_credit_card_mjcc",
-    "wb_live_breed_improvement_through_artificial_insemin",
-    "wb_live_community_canning_training_on_fruit_preserva",
-    "wb_live_ivri_institute_scholarship_for_m_v_sc_and_ph",
-    "as_live_community_canning_training_on_fruit_preserva",
-    "as_live_film_finance_scheme",
-    "as_live_assam_tea_plantations_provident_fund_scheme",
-    "as_live_financial_assistance_for_upsc_apsc_mains_exa",
-    "as_live_chief_minister_s_jeevan_jyoti_swaniyojan_yoj",
-    "as_live_inter_state_border_areas_development_program"
+    "central_live_national_scholarship_for_post_graduate_studi",
+    "central_live_national_handloom_development_programme_nhdp",
+    "central_live_pradhan_mantri_kaushal_vikas_yojana_short_te",
+    "central_live_national_livestock_mission_genetic_improveme",
+    "as_live_interest_subvention_scheme_for_housing_loan_",
+    "as_live_swahid_dayal_das_panika_swaniyojan_achoni",
+    "as_live_development_of_playfield_under_cmsguy"
   ],
   "packs": {
     "CENTRAL": {
-      "version": "2.0.19",
-      "total": 126,
-      "active": 56,
+      "version": "2.0.20",
+      "total": 127,
+      "active": 57,
       "closed": 70
     },
     "WB": {
@@ -54,10 +40,10 @@
       "closed": 35
     },
     "AS": {
-      "version": "2.0.18",
+      "version": "2.0.19",
       "total": 96,
-      "active": 51,
-      "closed": 45
+      "active": 52,
+      "closed": 44
     }
   }
 }
