@@ -1,8 +1,8 @@
 {
   "packId": "central_welfare_pack_v2",
   "state": "CENTRAL",
-  "version": "2.0.20",
-  "updatedAt": "2026-12-17",
+  "version": "2.0.21",
+  "updatedAt": "2026-12-18",
   "schemes": [
     {
       "id": "central_pm_kisan",
@@ -4200,7 +4200,7 @@
       "id": "central_live_tagore_national_fellowship_for_cultural_rese",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Tagore National Fellowship for Cultural Research",
@@ -4243,7 +4243,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Tagore%20National%20Fellowship%20for%20Cultural%20Research",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-18",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -4626,7 +4626,7 @@
       "id": "central_live_pradhan_mantri_matsya_sampada_yojana",
       "level": "central",
       "state": null,
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "Pradhan Mantri Matsya Sampada Yojana",
@@ -4669,7 +4669,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Pradhan%20Mantri%20Matsya%20Sampada%20Yojana",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-18",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -6271,7 +6271,7 @@
       "id": "central_live_national_savings_certificates_viii_issue_sch",
       "level": "central",
       "state": null,
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "National Savings Certificates (VIII-Issue) Scheme",
@@ -6314,7 +6314,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Savings%20Certificates%20(VIII-Issue)%20Scheme",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-18",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -6626,7 +6626,7 @@
       "id": "central_live_national_post_doctoral_fellowship",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "National Post Doctoral Fellowship",
@@ -6669,7 +6669,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Post%20Doctoral%20Fellowship",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-18",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -7765,7 +7765,7 @@
       "id": "central_live_national_grassroots_innovation_and_outstandi",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "National Grassroots Innovation and Outstanding Traditional Knowledge Awards",
@@ -7808,7 +7808,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Grassroots%20Innovation%20and%20Outstanding%20Traditional%20Knowledge%20Awards",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-18",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -7907,7 +7907,7 @@
       "id": "central_live_production_linked_incentive_pli_scheme_for_n",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Production Linked Incentive (PLI) Scheme For National Programme on Advanced Chemistry Cell (ACC) Battery Storage",
@@ -7950,7 +7950,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Production%20Linked%20Incentive%20(PLI)%20Scheme%20For%20National%20Programme%20on%20Advanced%20Chemistry%20Cell%20(ACC)%20Battery%20Storage",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-18",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -8333,7 +8333,7 @@
       "id": "central_live_tanariri_music_awards_festival_and_awards_na",
       "level": "central",
       "state": null,
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "Tanariri Music Awards Festival and Awards (National Level)",
@@ -8376,7 +8376,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Tanariri%20Music%20Awards%20Festival%20and%20Awards%20(National%20Level)",
-      "last_verified": "2026-12-14",
+      "last_verified": "2026-12-18",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -10117,7 +10117,7 @@
       "id": "central_live_deendayal_antyodaya_yojana_national_rural_li",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission",
@@ -10160,7 +10160,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Deendayal%20Antyodaya%20Yojana%20-%20National%20Rural%20Livelihoods%20Mission",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-18",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [

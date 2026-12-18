@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:43:49.110Z",
+  "updatedAt": "2026-12-18T07:05:10.014Z",
   "sourcesChecked": [
     "myscheme.gov.in (Assam)",
     "myscheme.gov.in (West Bengal)",
@@ -7,43 +7,52 @@
     "official_portal_liveness"
   ],
   "added": [
-    "central_live_honor_encouragement_of_national_internationa"
+    "as_live_pradhan_mantri_gram_sadak_yojana"
   ],
   "closed": [
-    "central_live_national_youth_award",
-    "central_live_pm_surya_ghar_muft_bijli_yojana",
-    "central_live_pradhan_mantri_matsya_sampada_yojana",
-    "central_live_national_savings_certificates_viii_issue_sch",
-    "as_live_inter_state_border_areas_development_program",
-    "as_live_mukhya_mantrir_eti_koli_duti_paat"
+    "central_live_tagore_national_fellowship_for_cultural_rese",
+    "central_live_national_post_doctoral_fellowship",
+    "central_live_national_grassroots_innovation_and_outstandi",
+    "central_live_production_linked_incentive_pli_scheme_for_n",
+    "central_live_deendayal_antyodaya_yojana_national_rural_li",
+    "wb_live_the_west_bengal_incentive_scheme_state_capit",
+    "wb_live_financial_support_scheme_for_farm_mechanizat",
+    "wb_live_funeral_expenses_for_the_construction_worker",
+    "wb_live_improved_cultivation_and_advanced_retting_ex",
+    "wb_live_toposili_bandhu_old_age_pension_scheme",
+    "as_live_film_finance_scheme",
+    "as_live_karmashree_the_chief_minister_s_award_for_ex",
+    "as_live_improved_cultivation_and_advanced_retting_ex"
   ],
   "reactivated": [
-    "central_live_national_scholarship_for_post_graduate_studi",
-    "central_live_national_handloom_development_programme_nhdp",
-    "central_live_pradhan_mantri_kaushal_vikas_yojana_short_te",
-    "central_live_national_livestock_mission_genetic_improveme",
-    "as_live_interest_subvention_scheme_for_housing_loan_",
-    "as_live_swahid_dayal_das_panika_swaniyojan_achoni",
-    "as_live_development_of_playfield_under_cmsguy"
+    "central_live_pradhan_mantri_matsya_sampada_yojana",
+    "central_live_national_savings_certificates_viii_issue_sch",
+    "central_live_tanariri_music_awards_festival_and_awards_na",
+    "as_live_combined_merit_scholarship",
+    "as_live_chief_minister_samagra_gramya_unnayan_yojana",
+    "as_live_agricultural_income_tax_holiday_under_the_as",
+    "as_live_pre_matric_scholarship_for_scheduled_tribe_s",
+    "as_live_exposure_visits_to_the_assam_legislative_ass",
+    "as_live_northeast_bpo_promotion_scheme"
   ],
   "packs": {
     "CENTRAL": {
-      "version": "2.0.20",
+      "version": "2.0.21",
       "total": 127,
-      "active": 57,
-      "closed": 70
+      "active": 55,
+      "closed": 72
     },
     "WB": {
-      "version": "2.0.19",
+      "version": "2.0.20",
       "total": 71,
-      "active": 36,
-      "closed": 35
+      "active": 31,
+      "closed": 40
     },
     "AS": {
-      "version": "2.0.19",
-      "total": 96,
-      "active": 52,
-      "closed": 44
+      "version": "2.0.20",
+      "total": 97,
+      "active": 56,
+      "closed": 41
     }
   }
 }
