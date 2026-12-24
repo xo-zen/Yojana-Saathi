@@ -1,8 +1,8 @@
 {
   "packId": "central_welfare_pack_v2",
   "state": "CENTRAL",
-  "version": "2.0.25",
-  "updatedAt": "2026-12-22",
+  "version": "2.0.26",
+  "updatedAt": "2026-12-24",
   "schemes": [
     {
       "id": "central_pm_kisan",
@@ -3108,7 +3108,7 @@
       "id": "central_live_national_livestock_mission_establishment_of_",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "National Livestock Mission: Establishment of Entrepreneurship for Breed Development of Rural Poultry",
@@ -3151,7 +3151,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Livestock%20Mission%3A%20Establishment%20of%20Entrepreneurship%20for%20Breed%20Development%20of%20Rural%20Poultry",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -3250,7 +3250,7 @@
       "id": "central_live_national_bamboo_mission",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "National Bamboo Mission",
@@ -3293,7 +3293,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Bamboo%20Mission",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -3540,7 +3540,7 @@
       "id": "central_live_prime_minister_s_scholarship_scheme_for_rail",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Prime Minister's Scholarship Scheme for Railway Protection Force",
@@ -3586,7 +3586,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Prime%20Minister's%20Scholarship%20Scheme%20for%20Railway%20Protection%20Force",
-      "last_verified": "2026-12-08",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -4058,7 +4058,7 @@
       "id": "central_live_sardar_patel_national_unity_award",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Sardar Patel National Unity Award",
@@ -4101,7 +4101,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Sardar%20Patel%20National%20Unity%20Award",
-      "last_verified": "2026-11-28",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -4200,7 +4200,7 @@
       "id": "central_live_tagore_national_fellowship_for_cultural_rese",
       "level": "central",
       "state": null,
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "Tagore National Fellowship for Cultural Research",
@@ -4243,7 +4243,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Tagore%20National%20Fellowship%20for%20Cultural%20Research",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -4271,7 +4271,7 @@
       "id": "central_live_national_youth_award",
       "level": "central",
       "state": null,
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "National Youth Award",
@@ -4314,7 +4314,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Youth%20Award",
-      "last_verified": "2026-12-17",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -5561,7 +5561,7 @@
       "id": "central_live_national_mission_on_edible_oil_oil_palm_plan",
       "level": "central",
       "state": null,
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "National Mission on Edible Oil–Oil Palm: Planting Materials",
@@ -5604,7 +5604,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Mission%20on%20Edible%20Oil%E2%80%93Oil%20Palm%3A%20Planting%20Materials",
-      "last_verified": "2026-12-22",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -7549,7 +7549,7 @@
       "id": "central_live_atal_shresth_shahar_yojna",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Atal Shresth Shahar Yojna",
@@ -7592,7 +7592,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Atal%20Shresth%20Shahar%20Yojna",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -8049,7 +8049,7 @@
       "id": "central_live_national_water_awards",
       "level": "central",
       "state": null,
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "National Water Awards",
@@ -8092,7 +8092,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Water%20Awards",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [
@@ -9904,7 +9904,7 @@
       "id": "central_live_national_livestock_mission_genetic_improveme",
       "level": "central",
       "state": null,
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "National Livestock Mission: Genetic Improvement of Pig Breeds - Import of Exotic Pig Germplasm",
@@ -9947,7 +9947,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=National%20Livestock%20Mission%3A%20Genetic%20Improvement%20of%20Pig%20Breeds%20-%20Import%20of%20Exotic%20Pig%20Germplasm",
-      "last_verified": "2026-12-21",
+      "last_verified": "2026-12-24",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (Central)",
       "target_groups": [

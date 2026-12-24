@@ -1,29 +1,66 @@
 {
-  "updatedAt": "2026-12-23T07:46:23.767Z",
+  "updatedAt": "2026-12-24T07:49:42.705Z",
   "sourcesChecked": [
+    "myscheme.gov.in (Assam)",
+    "myscheme.gov.in (West Bengal)",
+    "myscheme.gov.in (Central)",
     "official_portal_liveness"
   ],
   "added": [],
-  "closed": [],
-  "reactivated": [],
+  "closed": [
+    "central_live_national_livestock_mission_establishment_of_",
+    "central_live_national_bamboo_mission",
+    "central_live_prime_minister_s_scholarship_scheme_for_rail",
+    "central_live_sardar_patel_national_unity_award",
+    "central_live_atal_shresth_shahar_yojna",
+    "central_live_national_water_awards",
+    "wb_live_pension_benefit",
+    "wb_live_swachh_bharat_mission_urban_2_0",
+    "wb_live_large_cardamom_irrigation_land_development_i",
+    "wb_live_old_age_pension_to_handloom_weavers_under_co",
+    "as_live_swami_vivekananda_assam_youth_empowerment",
+    "as_live_general_pension_a_b_o_c_w_w_b",
+    "as_live_disability_pension_a_b_o_c_w_w_b",
+    "as_live_north_east_skill_centre",
+    "as_live_financial_grants_in_aid_to_sc_st_patients_su",
+    "as_live_inter_state_border_areas_development_program",
+    "as_live_swachh_bharat_mission_urban_2_0",
+    "as_live_mukhya_mantrir_eti_koli_duti_paat",
+    "as_live_mukhiya_mantri_protsahan_yojna",
+    "as_live_simon_sing_horo_special_post_matric_scholars"
+  ],
+  "reactivated": [
+    "central_live_tagore_national_fellowship_for_cultural_rese",
+    "central_live_national_youth_award",
+    "central_live_national_mission_on_edible_oil_oil_palm_plan",
+    "central_live_national_livestock_mission_genetic_improveme",
+    "wb_live_death_benefit",
+    "wb_live_chief_minister_floriculture_mission",
+    "as_live_abhinandan_education_loan_subsidy_scheme",
+    "as_live_chief_minister_floriculture_mission",
+    "as_live_coaching_for_higher_studies",
+    "as_live_maternity_benefit_a_b_o_c_w_w_b",
+    "as_live_promotion_of_tribal_culture",
+    "as_live_financial_assistance_for_higher_studies"
+  ],
   "packs": {
     "CENTRAL": {
-      "version": "2.0.25",
+      "version": "2.0.26",
       "total": 130,
-      "active": 60,
-      "closed": 70
+      "active": 58,
+      "closed": 72
     },
     "WB": {
-      "version": "2.0.24",
+      "version": "2.0.25",
       "total": 75,
-      "active": 42,
-      "closed": 33
+      "active": 40,
+      "closed": 35
     },
     "AS": {
-      "version": "2.0.23",
+      "version": "2.0.24",
       "total": 100,
-      "active": 68,
-      "closed": 32
+      "active": 64,
+      "closed": 36
     }
   }
 }
