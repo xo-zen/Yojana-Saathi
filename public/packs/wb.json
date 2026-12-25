@@ -1,8 +1,8 @@
 {
   "packId": "wb_welfare_pack_v2",
   "state": "WB",
-  "version": "2.0.25",
-  "updatedAt": "2026-12-24",
+  "version": "2.0.26",
+  "updatedAt": "2026-12-25",
   "schemes": [
     {
       "id": "wb_lakshmir_bhandar",
@@ -3075,7 +3075,7 @@
       "id": "wb_live_shikshashree",
       "level": "state",
       "state": "WB",
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Shikshashree",
@@ -3124,7 +3124,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Shikshashree",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-25",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
@@ -4461,7 +4461,7 @@
       "id": "wb_live_farm_machinery_bank_fmb_farm_machinery_hub_f",
       "level": "state",
       "state": "WB",
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "Farm Machinery Bank (FMB)/Farm Machinery Hub (FMH)",
@@ -4510,7 +4510,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Farm%20Machinery%20Bank%20(FMB)%2FFarm%20Machinery%20Hub%20(FMH)",
-      "last_verified": "2026-12-10",
+      "last_verified": "2026-12-25",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
@@ -5154,7 +5154,7 @@
       "id": "wb_live_tool_purchase_grant_for_the_construction_wor",
       "level": "state",
       "state": "WB",
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "Tool Purchase Grant for the Construction Workers",
@@ -5203,7 +5203,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Tool%20Purchase%20Grant%20for%20the%20Construction%20Workers",
-      "last_verified": "2026-12-19",
+      "last_verified": "2026-12-25",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
@@ -5462,7 +5462,7 @@
       "id": "wb_live_promotion_of_exportable_surplus_of_identifie",
       "level": "state",
       "state": "WB",
-      "status": "closed",
+      "status": "active",
       "version": "1.0.0",
       "name": {
         "en": "Promotion of Exportable surplus of identified spices in NE: Cultivation of NE ginger (Ha)",
@@ -5511,7 +5511,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=Promotion%20of%20Exportable%20surplus%20of%20identified%20spices%20in%20NE%3A%20Cultivation%20of%20NE%20ginger%20(Ha)",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-25",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
@@ -5539,7 +5539,7 @@
       "id": "wb_live_west_bengal_freeship_scheme",
       "level": "state",
       "state": "WB",
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "West Bengal Freeship Scheme",
@@ -5588,7 +5588,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=West%20Bengal%20Freeship%20Scheme",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-25",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
@@ -5924,7 +5924,7 @@
       "id": "wb_live_ivri_institute_scholarship_for_m_v_sc_and_ph",
       "level": "state",
       "state": "WB",
-      "status": "active",
+      "status": "closed",
       "version": "1.0.0",
       "name": {
         "en": "IVRI Institute Scholarship For M.V.Sc. And Ph.D.",
@@ -5976,7 +5976,7 @@
       "cost": "free",
       "deadline": null,
       "source_url": "https://www.myscheme.gov.in/search?keyword=IVRI%20Institute%20Scholarship%20For%20M.V.Sc.%20And%20Ph.D.",
-      "last_verified": "2026-12-16",
+      "last_verified": "2026-12-25",
       "verified_by": "myscheme_live_sync",
       "owner": "myscheme.gov.in (West Bengal)",
       "target_groups": [
